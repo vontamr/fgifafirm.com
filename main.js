@@ -590,6 +590,10 @@
         "nav-leadership": "Leadership",
         "nav-offices": "Offices",
         "nav-contact": "Contact",
+        "nav-partners": "Partners",
+        "partners-kicker": "Partners",
+        "partners-h2": "Alliances that extend our reach.",
+        "partners-intro": "FGI collaborates with carefully selected technology and professional partners to deliver resilient, intelligent solutions across audit, forensic investigation, and assurance.",
         "hero-kicker": "F.G.I. Forensic Accounting",
         "hero-title": "Where integrity,<br>transparency & credibility count.",
         "hero-sub": "Global audit · Forensic investigation · Assurance",
@@ -653,6 +657,10 @@
         "nav-leadership": "Liderazgo",
         "nav-offices": "Oficinas",
         "nav-contact": "Contacto",
+        "nav-partners": "Socios",
+        "partners-kicker": "Socios",
+        "partners-h2": "Alianzas que extienden nuestro alcance.",
+        "partners-intro": "FGI colabora con socios tecnológicos y profesionales cuidadosamente seleccionados para ofrecer soluciones resilientes e inteligentes en auditoría, investigación forense y aseguramiento.",
         "hero-kicker": "F.G.I. Contabilidad Forense",
         "hero-title": "Donde la integridad,<br>la transparencia y la credibilidad cuentan.",
         "hero-sub": "Auditoría global · Investigación forense · Aseguramiento",
@@ -716,6 +724,10 @@
         "nav-leadership": "Leadership",
         "nav-offices": "Bureaux",
         "nav-contact": "Contact",
+        "nav-partners": "Partenaires",
+        "partners-kicker": "Partenaires",
+        "partners-h2": "Alliances qui étendent notre portée.",
+        "partners-intro": "FGI collabore avec des partenaires technologiques et professionnels soigneusement sélectionnés pour fournir des solutions résilientes et intelligentes en audit, investigation forensique et assurance.",
         "hero-kicker": "F.G.I. Comptabilité judiciaire",
         "hero-title": "Là où l’intégrité,<br>la transparence et la crédibilité comptent.",
         "hero-sub": "Audit mondial · Investigation judiciaire · Assurance",
@@ -815,7 +827,9 @@
   
     var maps = {
       us: '<svg viewBox="0 0 1440 700" preserveAspectRatio="xMidYMid slice"><ellipse cx="720" cy="380" rx="480" ry="200" fill="none" stroke="#9d1830" stroke-width="1.8" opacity="0.5"/><ellipse cx="720" cy="380" rx="360" ry="150" fill="none" stroke="#c4233d" stroke-width="1.3" opacity="0.38"/><ellipse cx="720" cy="380" rx="240" ry="100" fill="none" stroke="#e0b85a" stroke-width="1.1" opacity="0.32"/><path d="M0 520 Q 360 480 720 500 T 1440 520" fill="none" stroke="#9d1830" stroke-width="1.8" opacity="0.45"/><circle cx="420" cy="320" r="3.5" fill="#e0b85a" opacity="0.7"/><circle cx="780" cy="290" r="3.5" fill="#e0b85a" opacity="0.7"/><circle cx="1050" cy="380" r="3.5" fill="#e0b85a" opacity="0.7"/></svg>',
-      ca: '<svg viewBox="0 0 1440 700" preserveAspectRatio="xMidYMid slice"><ellipse cx="720" cy="340" rx="520" ry="230" fill="none" stroke="#9d1830" stroke-width="1.8" opacity="0.5"/><ellipse cx="720" cy="340" rx="390" ry="170" fill="none" stroke="#c4233d" stroke-width="1.3" opacity="0.38"/><ellipse cx="720" cy="340" rx="260" ry="110" fill="none" stroke="#e0b85a" stroke-width="1.1" opacity="0.32"/><path d="M0 480 Q 360 440 720 460 T 1440 480" fill="none" stroke="#9d1830" stroke-width="1.8" opacity="0.45"/><circle cx="380" cy="260" r="3.5" fill="#e0b85a" opacity="0.7"/><circle cx="720" cy="220" r="3.5" fill="#e0b85a" opacity="0.7"/><circle cx="1020" cy="300" r="3.5" fill="#e0b85a" opacity="0.7"/></svg>'
+      ca: '<svg viewBox="0 0 1440 700" preserveAspectRatio="xMidYMid slice"><ellipse cx="720" cy="340" rx="520" ry="230" fill="none" stroke="#9d1830" stroke-width="1.8" opacity="0.5"/><ellipse cx="720" cy="340" rx="390" ry="170" fill="none" stroke="#c4233d" stroke-width="1.3" opacity="0.38"/><ellipse cx="720" cy="340" rx="260" ry="110" fill="none" stroke="#e0b85a" stroke-width="1.1" opacity="0.32"/><path d="M0 480 Q 360 440 720 460 T 1440 480" fill="none" stroke="#9d1830" stroke-width="1.8" opacity="0.45"/><circle cx="380" cy="260" r="3.5" fill="#e0b85a" opacity="0.7"/><circle cx="720" cy="220" r="3.5" fill="#e0b85a" opacity="0.7"/><circle cx="1020" cy="300" r="3.5" fill="#e0b85a" opacity="0.7"/></svg>',
+      cb: '<svg viewBox="0 0 1440 700" preserveAspectRatio="xMidYMid slice"><ellipse cx="720" cy="400" rx="460" ry="180" fill="none" stroke="#9d1830" stroke-width="1.6" opacity="0.5"/><ellipse cx="720" cy="400" rx="340" ry="130" fill="none" stroke="#c4233d" stroke-width="1.2" opacity="0.38"/><ellipse cx="720" cy="400" rx="220" ry="90" fill="none" stroke="#e0b85a" stroke-width="1" opacity="0.32"/><path d="M0 540 Q 360 500 720 520 T 1440 540" fill="none" stroke="#9d1830" stroke-width="1.6" opacity="0.45"/><circle cx="480" cy="360" r="3.5" fill="#e0b85a" opacity="0.7"/><circle cx="720" cy="340" r="3.5" fill="#e0b85a" opacity="0.7"/><circle cx="960" cy="390" r="3.5" fill="#e0b85a" opacity="0.7"/></svg>',
+      mx: '<svg viewBox="0 0 1440 700" preserveAspectRatio="xMidYMid slice"><ellipse cx="720" cy="390" rx="490" ry="195" fill="none" stroke="#9d1830" stroke-width="1.7" opacity="0.5"/><ellipse cx="720" cy="390" rx="370" ry="145" fill="none" stroke="#c4233d" stroke-width="1.25" opacity="0.38"/><ellipse cx="720" cy="390" rx="250" ry="100" fill="none" stroke="#e0b85a" stroke-width="1.05" opacity="0.32"/><path d="M0 530 Q 360 490 720 510 T 1440 530" fill="none" stroke="#9d1830" stroke-width="1.7" opacity="0.45"/><circle cx="450" cy="340" r="3.5" fill="#e0b85a" opacity="0.7"/><circle cx="750" cy="310" r="3.5" fill="#e0b85a" opacity="0.7"/><circle cx="1020" cy="370" r="3.5" fill="#e0b85a" opacity="0.7"/></svg>'
     };
   
     function updateMap(loc) {
@@ -858,6 +872,42 @@
         "cred-4-sub": "The firm behind the experts",
         "cred-4-desc": "The matter, kept moving across provinces.",
         "contact-intro": "Start with a secure call on our RingCentral line, then submit the intake form. We review every Canadian matter for fit before engagement."
+      },
+      cb: {
+        "point-gold": "Take charge of change and shape what’s next, with the team behind you.",
+        "point-sub": "Regional audit. Forensic investigation. Assurance that holds up.",
+        "hero-sub": "Caribbean audit · Forensic investigation · Assurance",
+        "cred-1-title": "CPA",
+        "cred-1-sub": "Certified Public Accountant",
+        "cred-1-desc": "The license the finding stands on.",
+        "cred-2-title": "CFE",
+        "cred-2-sub": "Certified Fraud Examiner",
+        "cred-2-desc": "The fraud examination.",
+        "cred-3-title": "Forensic accountant",
+        "cred-3-sub": "The records, rebuilt",
+        "cred-3-desc": "The file, rebuilt from the records.",
+        "cred-4-title": "Supporting staff",
+        "cred-4-sub": "The firm behind the experts",
+        "cred-4-desc": "The matter, kept moving.",
+        "contact-intro": "Start with a secure call on our RingCentral line, then submit the intake form. We review every matter for fit before engagement."
+      },
+      mx: {
+        "point-gold": "Take charge of change and shape what’s next, with the team behind you.",
+        "point-sub": "Mexican audit. Forensic investigation. Assurance that holds up.",
+        "hero-sub": "Mexican audit · Forensic investigation · Assurance",
+        "cred-1-title": "CPA",
+        "cred-1-sub": "Certified Public Accountant",
+        "cred-1-desc": "The license the finding stands on.",
+        "cred-2-title": "CFE",
+        "cred-2-sub": "Certified Fraud Examiner",
+        "cred-2-desc": "The fraud examination.",
+        "cred-3-title": "Forensic accountant",
+        "cred-3-sub": "The records, rebuilt",
+        "cred-3-desc": "The file, rebuilt from the records.",
+        "cred-4-title": "Supporting staff",
+        "cred-4-sub": "The firm behind the experts",
+        "cred-4-desc": "The matter, kept moving.",
+        "contact-intro": "Start with a secure call on our RingCentral line, then submit the intake form. We review every matter for fit before engagement."
       }
     };
   
@@ -870,7 +920,7 @@
     }
   
     function setLocation(loc) {
-      if (loc !== "us" && loc !== "ca") return;
+      if (loc !== "us" && loc !== "ca" && loc !== "cb" && loc !== "mx") return;
       var main = document.querySelector(".page-content");
       if (main) main.classList.add("is-switching");
       setTimeout(function () {
@@ -898,10 +948,54 @@
   
     try {
       var savedLoc = localStorage.getItem("fgi-loc");
-      if (savedLoc === "ca" || savedLoc === "us") setLocation(savedLoc);
+      if (savedLoc === "ca" || savedLoc === "us" || savedLoc === "cb" || savedLoc === "mx") setLocation(savedLoc);
       else updateMap("us");
     } catch (e) {
       updateMap("us");
     }
   
   })();
+  // ---------- Partners modal ----------
+  var partnersModal = document.getElementById("partners-modal");
+
+  function openPartnersModal() {
+    if (!partnersModal) return;
+    partnersModal.removeAttribute("hidden");
+    partnersModal.setAttribute("aria-hidden", "false");
+    partnersModal.classList.add("is-open");
+    document.body.classList.add("modal-open");
+  }
+
+  function closePartnersModal() {
+    if (!partnersModal) return;
+    partnersModal.classList.remove("is-open");
+    partnersModal.setAttribute("hidden", "");
+    partnersModal.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("modal-open");
+  }
+
+  if (partnersModal) {
+    partnersModal.querySelectorAll("[data-partners-close]").forEach(function (el) {
+      el.addEventListener("click", closePartnersModal);
+    });
+
+    partnersModal.addEventListener("click", function (event) {
+      if (event.target === partnersModal || event.target.classList.contains("partners-modal-backdrop")) {
+        closePartnersModal();
+      }
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && partnersModal.classList.contains("is-open")) {
+        closePartnersModal();
+      }
+    });
+  }
+
+  // Open partners modal from nav and footer links
+  document.querySelectorAll('a[href="#partners"]').forEach(function (link) {
+    link.addEventListener("click", function (event) {
+      event.preventDefault();
+      openPartnersModal();
+    });
+  });
